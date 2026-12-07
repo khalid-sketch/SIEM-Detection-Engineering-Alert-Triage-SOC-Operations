@@ -1,0 +1,252 @@
+{
+  "name": "NileTech SOC coverage",
+  "versions": {
+    "attack": "16",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "DEPI Project 4 - detection coverage of priority techniques",
+  "techniques": [
+    {
+      "techniqueID": "T1566",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1047",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1543.003",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.005",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.001",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1136",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1068",
+      "score": 0,
+      "color": "#fecaca",
+      "comment": "Gap - no data source",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562",
+      "score": 0,
+      "color": "#fecaca",
+      "comment": "Gap - no data source",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1621",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.002",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.001",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1570",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.004",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1572",
+      "score": 0,
+      "color": "#fecaca",
+      "comment": "Gap - no data source",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1041",
+      "score": 2,
+      "color": "#0e9f6e",
+      "comment": "Covered - tested rule",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 1,
+      "color": "#fcd34d",
+      "comment": "Partial - data available, untested",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 0,
+      "color": "#fecaca",
+      "comment": "Gap - no data source",
+      "enabled": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#fecaca",
+      "#fcd34d",
+      "#0e9f6e"
+    ],
+    "minValue": 0,
+    "maxValue": 2
+  },
+  "legendItems": [
+    {
+      "label": "Covered - tested rule",
+      "color": "#0e9f6e"
+    },
+    {
+      "label": "Partial - data available, untested",
+      "color": "#fcd34d"
+    },
+    {
+      "label": "Gap - no data source",
+      "color": "#fecaca"
+    }
+  ]
+}

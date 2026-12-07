@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-11-19T10:42:17.311+0000",
+  "rule": {
+    "id": "100170",
+    "level": 12,
+    "description": "UC-08 Encoded PowerShell executed by C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE on WIN11-FIN-07",
+    "groups": ["niletech", "execution"],
+    "mitre": { "id": ["T1059.001", "T1027"], "tactic": ["Execution", "Defense Evasion"] }
+  },
+  "agent": { "id": "001", "name": "WIN11-FIN-07", "ip": "10.10.20.47" },
+  "data": {
+    "win": {
+      "system": { "eventID": "1", "providerName": "Microsoft-Windows-Sysmon", "computer": "WIN11-FIN-07" },
+      "eventdata": {
+        "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "commandLine": "powershell -w hidden -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABOAGUAdAAuAFcAZQBiAEMAbABpAGUAbgB0ACkA",
+        "parentImage": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+        "user": "NILETECH\\h.salem",
+        "hashes": "SHA256=LAB-SAMPLE-HASH"
+      }
+    }
+  }
+}

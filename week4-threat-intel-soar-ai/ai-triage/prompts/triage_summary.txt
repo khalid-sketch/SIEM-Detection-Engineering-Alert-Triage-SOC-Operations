@@ -1,0 +1,9 @@
+You are a SOC L2 analyst. Use only the facts in the alert below; if something is unknown, say "unknown".
+
+1) Summarize this alert in 3 lines.
+2) Map it to MITRE ATT&CK technique IDs with names.
+3) List 5 investigation questions the analyst should answer next.
+4) Suggest a priority (P1-P4) with a one-line reason.
+
+Alert (JSON):
+{alert}
